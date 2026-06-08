@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hotels</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+.custom-navbar {
+      background-color: #0d6efd;
+      min-height: 90px;
+    }
+
+    .navbar-brand {
+      color: white;
+    }
+
+    .nav-link {
+      color: white;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: yellow;
+    }
+
+.hotel-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.hotel-card:hover {
+  transform: translateY(-10px);
+}
+
+.hotel-img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.price {
+  color: #0d6efd;
+  font-weight: bold;
+}
+ .footer-section {
+      background-color: #0d6efd;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: white;
+    }
+
+    .footer-links a:hover {
+      color: yellow;
+    }
+</style>
+</head>
+<body>
+
+ <!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+
+  <div class="container">
+
+    
+    <a class="navbar-brand fs-2 fw-bold" href="index.html">
+      Travelo
+    </a>
+
+  
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav ms-auto gap-3 text-center">
+
+        <li class="nav-item">
+          <a class="nav-link active fs-5" href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="about.html">
+            About
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="destinations.html">
+            Destinations
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="hotels.html">
+            Hotels
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="gallery.html">
+            Gallery
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="packages.html">
+            Packages
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-warning px-4 py-2 fw-bold" href="booking.html">
+            Book Now
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+<!-- Navbar End -->
+
+
+  <!-- Hotels Section -->
+  <section class="container py-5">
+
+    <div class="row g-4">
+
+      <!-- Hotel 1 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Sea View Hotel</h3>
+
+            <p>
+              Beautiful beachside hotel with luxury rooms.
+            </p>
+
+            <h5>
+              📍 Goa, India
+            </h5>
+
+            <h4 class="price">
+              ₹4,999 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹8,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hotel 2 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Royal Palace Hotel</h3>
+
+            <p>
+              Experience royal luxury and premium comfort.
+            </p>
+
+            <h5>
+              📍 Jaipur, India
+            </h5>
+
+            <h4 class="price">
+              ₹5,999 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹10,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hotel 3 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Mountain Resort</h3>
+
+            <p>
+              Peaceful mountain stay with beautiful views.
+            </p>
+
+            <h5>
+              📍 Manali, India
+            </h5>
+
+            <h4 class="price">
+              ₹6,499 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹11,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hotel 4 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Skyline Hotel</h3>
+
+            <p>
+              Modern hotel with city skyline view rooms.
+            </p>
+
+            <h5>
+              📍 Mumbai, India
+            </h5>
+
+            <h4 class="price">
+              ₹5,499 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹9,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hotel 5 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Nature Resort</h3>
+
+            <p>
+              Enjoy greenery and peaceful natural atmosphere.
+            </p>
+
+            <h5>
+              📍 Kerala, India
+            </h5>
+
+            <h4 class="price">
+              ₹4,499 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹7,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hotel 6 -->
+      <div class="col-md-4">
+
+        <div class="card hotel-card border-0 shadow">
+
+          <img
+            src="https://images.unsplash.com/photo-1455587734955-081b22074882"
+            class="card-img-top hotel-img"
+            alt=""
+          >
+
+          <div class="card-body">
+
+            <h3>Snow View Hotel</h3>
+
+            <p>
+              Luxury rooms with beautiful snowy mountain views.
+            </p>
+
+            <h5>
+              📍 Kashmir, India
+            </h5>
+
+            <h4 class="price">
+              ₹6,999 / 1 Night
+            </h4>
+
+            <h5 class="text-secondary">
+              ₹12,999 / 2 Nights
+            </h5>
+
+            <a class="btn btn-primary mt-3">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+<!-- Footer -->
+<footer class="footer-section text-white py-5">
+
+  <div class="container">
+
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Travelo
+        </h2>
+
+        <p>
+          Explore beautiful destinations, hotels and tour packages
+          with Travelo.
+        </p>
+
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Quick Links
+        </h2>
+
+        <ul class="list-unstyled footer-links">
+
+          <li><a href="index.html">Home</a></li>
+
+          <li><a href="about.html">About</a></li>
+
+          <li><a href="destinations.html">Destinations</a></li>
+
+          <li><a href="hotels.html">Hotels</a></li>
+
+          <li><a href="gallery.html">Gallery</a></li>
+
+          <li><a href="packages.html">Packages</a></li>
+
+          <li><a href="booking.html">Book Now</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Contact Us
+        </h2>
+
+        <p>Email: travelo@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Ahilyanagar, Maharashtra</p>
+
+      </div>
+
+    </div>
+
+    <hr class="bg-white mt-4">
+
+    <div class="text-center mt-3">
+      <p>
+        © 2026 Travelo | All Rights Reserved
+      </p>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>

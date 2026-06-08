@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Travelo Navbar</title>
+
+  
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <style>
+
+    .custom-navbar {
+      background-color: #0d6efd;
+      min-height: 90px;
+    }
+
+    .navbar-brand {
+      color: white;
+    }
+
+    .nav-link {
+      color: white;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: yellow;
+    }
+    /* About Section */
+
+.about-section {
+  background-color: #f8f9fa;
+}
+
+.about-title {
+  font-size: 50px;
+  color: #0d6efd;
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.about-img {
+  transition: 0.4s;
+  border-radius: 20px;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* Feedback Section */
+
+.feedback-section {
+  background-color: #f8f9fa;
+}
+
+.feedback-title {
+  font-size: 50px;
+  color: #0d6efd;
+}
+
+.feedback-card {
+  border: none;
+  border-radius: 15px;
+  transition: 0.4s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feedback-card:hover {
+  transform: translateY(-8px);
+}
+
+.feedback-text {
+  color: #555;
+  line-height: 1.8;
+  font-size: 17px;
+}
+ .footer-section {
+      background-color: #0d6efd;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: white;
+    }
+
+    .footer-links a:hover {
+      color: yellow;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+
+  <div class="container">
+
+    
+    <a class="navbar-brand fs-2 fw-bold" href="index.html">
+      Travelo
+    </a>
+
+  
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav ms-auto gap-3 text-center">
+
+        <li class="nav-item">
+          <a class="nav-link active fs-5" href="index.html">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="about.html">
+            About
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="destinations.html">
+            Destinations
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="hotels.html">
+            Hotels
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="gallery.html">
+            Gallery
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fs-5" href="packages.html">
+            Packages
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-warning px-4 py-2 fw-bold" href="booking.html">
+            Book Now
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+<!-- Navbar End -->
+
+<!-- About Section Start -->
+<section class="about-section py-5">
+
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <!-- About Image -->
+      <div class="col-md-6 mb-4 mb-md-0">
+
+        <img 
+          src="https://static.vecteezy.com/system/resources/thumbnails/008/009/837/small/outdoor-tourism-landscape-luxurious-beach-resort-with-swimming-pool-and-beach-chairs-or-loungers-umbrellas-with-palm-trees-and-blue-sky-sea-horizon-summer-island-relax-travel-and-idyllic-vacation-photo.jpg" 
+          class="img-fluid rounded about-img"
+          alt="About Travelo"
+        >
+
+      </div>
+
+      <!-- About Content -->
+      <div class="col-md-6">
+
+        <h1 class="fw-bold mb-4 about-title">
+          About Us
+        </h1>
+
+        <p class="about-text">
+          Welcome to Travelo — your trusted travel partner for unforgettable journeys.
+          We help travelers explore beautiful destinations, book comfortable hotels,
+          and enjoy affordable travel packages with ease.
+        </p>
+
+        <p class="about-text">
+          Our mission is to make every trip memorable, exciting, and stress-free.
+          Whether you love beaches, mountains, or adventure trips, Travelo is here
+          to turn your travel dreams into reality.
+        </p>
+
+        <a href="packages.html" class="btn btn-primary px-4 py-2 fw-bold mt-3">
+          Explore Packages
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- About Section End -->
+
+<!-- Feedback Section Start -->
+<section class="feedback-section py-5">
+
+  <div class="container">
+
+    <!-- Title -->
+    <h1 class="text-center fw-bold feedback-title mb-5">
+      Customer Feedback
+    </h1>
+
+    <div class="row g-4">
+
+      <!-- Feedback 1 -->
+      <div class="col-md-4">
+
+        <div class="card feedback-card h-100 p-4">
+
+          <h4 class="fw-bold mb-3">
+            Rahul Sharma
+          </h4>
+
+          <p class="text-warning fs-5">
+            ★★★★★
+          </p>
+
+          <p class="feedback-text">
+            Travelo provided an amazing experience. The destinations were
+            beautiful and the hotel service was excellent.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Feedback 2 -->
+      <div class="col-md-4">
+
+        <div class="card feedback-card h-100 p-4">
+
+          <h4 class="fw-bold mb-3">
+            Priya Verma
+          </h4>
+
+          <p class="text-warning fs-5">
+            ★★★★★
+          </p>
+
+          <p class="feedback-text">
+            Very easy booking process and affordable packages. I enjoyed my trip
+            a lot with Travelo.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Feedback 3 -->
+      <div class="col-md-4">
+
+        <div class="card feedback-card h-100 p-4">
+
+          <h4 class="fw-bold mb-3">
+            Anjali Patil
+          </h4>
+
+          <p class="text-warning fs-5">
+            ★★★★★
+          </p>
+
+          <p class="feedback-text">
+            Excellent customer support and well-planned tours. Highly recommended
+            for travel lovers.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- Feedback Section End -->
+
+<!-- Footer -->
+<footer class="footer-section text-white py-5">
+
+  <div class="container">
+
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Travelo
+        </h2>
+
+        <p>
+          Explore beautiful destinations, hotels and tour packages
+          with Travelo.
+        </p>
+
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Quick Links
+        </h2>
+
+        <ul class="list-unstyled footer-links">
+
+          <li><a href="index.html">Home</a></li>
+
+          <li><a href="about.html">About</a></li>
+
+          <li><a href="destinations.html">Destinations</a></li>
+
+          <li><a href="hotels.html">Hotels</a></li>
+
+          <li><a href="gallery.html">Gallery</a></li>
+
+          <li><a href="packages.html">Packages</a></li>
+
+          <li><a href="booking.html">Book Now</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4">
+
+        <h2 class="mb-4">
+          Contact Us
+        </h2>
+
+        <p>Email: travelo@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Ahilyanagar, Maharashtra</p>
+
+      </div>
+
+    </div>
+
+    <hr class="bg-white mt-4">
+
+    <div class="text-center mt-3">
+      <p>
+        © 2026 Travelo | All Rights Reserved
+      </p>
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
